@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Ghosting Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="ghost-icon">👻</div>
+        <div class="title-group">
+          <h1>Website Ghosting</h1>
+          <p class="subtitle">Anti-Distraction Deterrent</p>
+        </div>
+      </div>
+      <div class="status-badge" id="statusBadge">Active</div>
+    </header>
+
+    <!-- Master Toggle -->
+    <div class="card toggle-card">
+      <div class="card-info">
+        <span class="card-label">Ghosting System</span>
+        <span class="card-description" id="toggleDescription">Deterrent active on social sites</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="enableToggle" checked>
+        <span class="slider round"></span>
+      </label>
+    </div>
+
+    <!-- Threshold Settings -->
+    <div class="card settings-card">
+      <h2 class="section-title">Timer Thresholds</h2>
+      
+      <!-- Phase 1 Slider -->
+      <div class="setting-group">
+        <div class="setting-header">
+          <label for="phase1Input">Phase 1: Ghosting</label>
+          <span class="badge badge-phase1" id="phase1Badge">10s</span>
+        </div>
+        <div class="slider-row">
+          <input type="range" id="phase1Slider" min="5" max="60" value="10" step="1">
+          <input type="number" id="phase1Input" min="5" max="300" value="10" class="num-input">
+        </div>
+        <p class="setting-hint">Page rotates, blurs, and interactive elements evade cursor.</p>
+      </div>
+
+      <!-- Phase 2 Slider -->
+      <div class="setting-group">
+        <div class="setting-header">
+          <label for="phase2Input">Phase 2: The Abyss</label>
+          <span class="badge badge-phase2" id="phase2Badge">25s</span>
+        </div>
+        <div class="slider-row">
+          <input type="range" id="phase2Slider" min="10" max="120" value="25" step="1">
+          <input type="number" id="phase2Input" min="10" max="600" value="25" class="num-input">
+        </div>
+        <p class="setting-hint">Page collapses off screen, locking scrolling and interactions.</p>
+      </div>
+    </div>
+
+    <!-- Target Domains List -->
+    <div class="card domains-card">
+      <h2 class="section-title">Targeted Platforms</h2>
+      <div class="domain-tags">
+        <span class="domain-tag">YouTube</span>
+        <span class="domain-tag">Reddit</span>
+        <span class="domain-tag">X / Twitter</span>
+      </div>
+    </div>
+
+    <!-- Footer Action -->
+    <footer class="footer">
+      <button type="button" id="saveBtn" class="primary-btn">Save Settings</button>
+      <div id="toastMessage" class="toast hidden">Settings Saved!</div>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
